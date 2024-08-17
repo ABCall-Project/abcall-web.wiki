@@ -1,6 +1,9 @@
 # Proyecto ABCall
 
-## Miembros - Equipo de trabajo
+
+## Miembros - Equipo de trabajo Code Squad
+
+<img src="https://github.com/user-attachments/assets/fcd21b21-1c75-4420-a61d-0af09d8b8758" alt="drawing" width="256"/>
 
 | Nombre                  | Correo                      |  Usuario github | Slack          | Rol Scrum        |
 | ------------------------| ----------------------------|-----------------|-----------|------------------|
