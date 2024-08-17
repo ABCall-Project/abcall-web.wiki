@@ -1,2 +1,2 @@
 # 1. Semana 1
-* ## [Épicas y features asociados al proyecto](https://github.com/The-Software-Design-Company/tsdc-vynils-app/wiki)
+* ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
