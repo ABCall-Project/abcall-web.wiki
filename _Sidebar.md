@@ -8,7 +8,7 @@
 * ## [Documento del alcance](https://github.com/ABCall-Project/abcall-web/wiki/Documento-del-alcance)
 * ## [Hoja de trabajo](https://github.com/ABCall-Project/abcall-web/wiki/Hoja-de-trabajo-con-objetivos,-restricciones-y-requisitos-de-calidad.-%C3%89picas-e-historias-de-usuario-en-la-plataforma-escogida)
 * ## [Documento de estrategia de pruebas](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-estrategia-de-pruebas)
-* ## [Visión de arquitectura]()
+* ## [Visión de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Visi%C3%B3n-de-arquitectura)
 * ## [Board del proyecto]()
 * ## [Showcase]()
 
