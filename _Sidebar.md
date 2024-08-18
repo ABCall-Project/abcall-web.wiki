@@ -6,8 +6,7 @@
 * ## [Showcase]()
 # 2. Semana 2
 * ## [Documento del alcance]()
-* ## [Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e
-historias de usuario en la plataforma escogida]()
+* ## [Hoja de trabajo]()
 * ## [Documento de estrategia de pruebas]()
 * ## [Visión de arquitectura]()
 * ## [Board del proyecto]()
