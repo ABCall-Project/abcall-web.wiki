@@ -7,7 +7,7 @@
 # 2. Semana 2
 * ## [Documento del alcance](https://github.com/ABCall-Project/abcall-web/wiki/Documento-del-alcance)
 * ## [Hoja de trabajo](https://github.com/ABCall-Project/abcall-web/wiki/Hoja-de-trabajo-con-objetivos,-restricciones-y-requisitos-de-calidad.-%C3%89picas-e-historias-de-usuario-en-la-plataforma-escogida)
-* ## [Documento de estrategia de pruebas]()
+* ## [Documento de estrategia de pruebas](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-estrategia-de-pruebas)
 * ## [Visión de arquitectura]()
 * ## [Board del proyecto]()
 * ## [Showcase]()
