@@ -5,7 +5,7 @@
 * ## [Tableros del Proyecto](https://github.com/ABCall-Project/abcall-web/wiki/Tableros-del-proyecto)
 * ## [Showcase]()
 # 2. Semana 2
-* ## [Documento del alcance]()
+* ## [Documento del alcance](https://github.com/ABCall-Project/abcall-web/wiki/Documento-del-alcance)
 * ## [Hoja de trabajo]()
 * ## [Documento de estrategia de pruebas]()
 * ## [Visión de arquitectura]()
