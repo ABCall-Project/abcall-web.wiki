@@ -1,7 +1,7 @@
 # Showcase Semana 1
 ## Enlace de presentación
 
-[Presentación](https://github.com/user-attachments/files/16646675/grupo-14-presentacion-avance-semana-proyecto1.pdf)
+[Presentación](https://github.com/user-attachments/files/16738733/grupo-14-presentacion-avance-semana2-proyecto1.pdf)
 
 ## Video
 
