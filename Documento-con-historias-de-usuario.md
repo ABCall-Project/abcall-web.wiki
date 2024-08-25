@@ -1,0 +1,2 @@
+# Documento con historias de usuario (alto nivel funcional y detalladas
+arquitectura) en la plataforma seleccionada. Priorización
