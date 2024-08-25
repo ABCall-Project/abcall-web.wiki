@@ -5,4 +5,4 @@
 
 ## Video
 
-[Showcase](https://uniandes.voicethread.com/myvoice/thread/28633437/162379875)
+[Showcase](https://uniandes.voicethread.com/myvoice/thread/28576483/162032985)
