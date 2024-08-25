@@ -13,7 +13,7 @@
 * ## [Board del proyecto](https://github.com/ABCall-Project/abcall-web/wiki/Tableros-del-proyecto)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-2)
 # 3. Semana 3
-* ## [Hoja de trabajo escenarios de calidad]()
+* ## [Hoja de trabajo escenarios de calidad](https://github.com/ABCall-Project/abcall-web/wiki/Hoja-de-trabajo-escenarios-de-calidad)
 * ## [Documento con historias de usuario]()
 * ## [Documento de estrategia de pruebas]()
 * ## [Definición de frameworks y ambientes]()
