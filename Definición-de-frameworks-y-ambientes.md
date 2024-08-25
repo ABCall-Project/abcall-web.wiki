@@ -1,7 +1,7 @@
 # Definición de frameworks y ambientes
 ## Framework para pruebas
 
-| Capa                   | Frameworks                  | Icon            |
+| Capa                   | Frameworks                  |            |
 | -----------------------| ----------------------------|-----------------|
 |Backend                 |Python unittest              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />|
 |Mobile                 |React testing library              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />|
@@ -12,6 +12,6 @@
 
 ## Framework para el componente web, alineado con test e internacionalización
 
-| Frameworks                  | Icon            |
+| Frameworks                  |            |
 | ----------------------------|-----------------|
-|React Native              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />|
+|Angular                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />|
