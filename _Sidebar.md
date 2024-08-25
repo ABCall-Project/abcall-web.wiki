@@ -12,4 +12,10 @@
 * ## [Visión de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Visi%C3%B3n-de-arquitectura)
 * ## [Board del proyecto](https://github.com/ABCall-Project/abcall-web/wiki/Tableros-del-proyecto)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-2)
-
+# 3. Semana 3
+* ## [Hoja de trabajo escenarios de calidad]()
+* ## [Documento con historias de usuario]()
+* ## [Documento de estrategia de pruebas]()
+* ## [Definición de frameworks y ambientes]()
+* ## [Plan de trabajo y tablero]()
+* ## [Showcase]()
