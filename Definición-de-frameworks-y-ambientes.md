@@ -15,6 +15,7 @@
 | Nombre                  |Frameworks            |
 | ----------------------------|-----------------|
 |Angular                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />|
+|NodeJS                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" />|
 |Internacionalización        |i18n|
 
 ## Framework para el componente móvil, alineado con test e internacionalización
@@ -22,6 +23,7 @@
 | Nombre                  |Frameworks            |
 | ----------------------------|-----------------|
 |React Native                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />|
+|NodeJS                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" />|
 |Internacionalización        |i18n|
 
 ## Framework para el componente backend
@@ -30,3 +32,17 @@
 | ----------------------------|-----------------|
 |Flask                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />|
 |GraphQL        |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain-wordmark.svg" />|
+
+## Base de datos
+
+| Nombre                  |Tecnología            |
+| ----------------------------|-----------------|
+|PostgreSQL                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />|
+
+## Lenguajes de programación
+
+| Nombre                  |Tecnología            |
+| ----------------------------|-----------------|
+|Python                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />|
+|Typescript                 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />|
+|Javascript                 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />|
