@@ -56,3 +56,10 @@
 |Kubernetes                 |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original-wordmark.svg" />|
 |Docker                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" /> |
 |Nginx                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" />|
+
+## Ambientes
+
+| Ambiente                   |Descripción                                                    |
+| ---------------------------|---------------------------------------------------------------|
+|Staging                     |Ambiente para hacer pruebas y revisiones de las funcionalidades|
+|Production                  |Ambiente productivo                                            |
