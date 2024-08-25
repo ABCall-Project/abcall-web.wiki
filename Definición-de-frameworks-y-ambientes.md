@@ -16,3 +16,17 @@
 | ----------------------------|-----------------|
 |Angular                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />|
 |Internacionalización        |i18n|
+
+## Framework para el componente móvil, alineado con test e internacionalización
+
+| Nombre                  |Frameworks            |
+| ----------------------------|-----------------|
+|React Native                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />|
+|Internacionalización        |i18n|
+
+## Framework para el componente backend
+
+| Nombre                  |Frameworks            |
+| ----------------------------|-----------------|
+|Flask                     |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />|
+|GraphQL        |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain-wordmark.svg" />|
