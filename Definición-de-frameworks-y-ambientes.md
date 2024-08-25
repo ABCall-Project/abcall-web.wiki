@@ -7,8 +7,7 @@
 |Mobile                 |React testing library              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" />|
 |Mobile                |Jest              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" />|
 |Mobile y frontend                |Cypress              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" />|
-|Mobile, backend y frontend                 |Sonarqube              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" />
-          |
+|Mobile, backend y frontend                 |Sonarqube              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" />|
 |Frontend                |Karma              |<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/karma/karma-original.svg" />|
 
 ## Framework para el componente web, alineado con test e internacionalización
