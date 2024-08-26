@@ -13,4 +13,13 @@ Como resultado de la estimación el equipo tiene una velocidad de <b><span style
 <img width="895" alt="resultado-velocidad-del-equipo" src="https://github.com/user-attachments/assets/70095985-7b3a-4155-b88c-a71c6e644363">
 
 
+## Priorización de historias de usuario.
+
+Se realizó un ejercicio de priorización de las historias de usuario por sprint considerando el valor que le aportan al cliente final.
+
+![Screenshot 2024-08-25 at 9 21 17 PM](https://github.com/user-attachments/assets/de534180-bfbc-4238-b0d6-ca40a91e75d6)
+
+Ver el detalle de la priorización en el [user story mapping](https://miro.com/app/board/uXjVKrfQFo8=/)
+
+
 
