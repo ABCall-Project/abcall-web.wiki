@@ -14,8 +14,8 @@
 
 ## Tableros del Proyecto
 
-| Nombre                                            | Enlace                                 |
-| --------------------------------------------------| ---------------------------------------|
-|Tablero de funcionalidades                         |[Tablero de funcionalidades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)                             |
-|Tablero de actividades                        |[Tablero de actividades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/5?label=Actividades)                             |
-|Tablero de arquitectura                        |[Tablero de arquitectura](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/6)                             |
+| Nombre                                            | Board                                 |Backlog                                 |
+| --------------------------------------------------| ---------------------------------------| ---------------------------------------|
+|Tablero de funcionalidades                         |[Tablero de funcionalidades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)                             |[Backlog funcional](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible) |
+|Tablero de actividades                        |[Tablero de actividades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/5?label=Actividades)|[Backlog actividades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/list?filter=type%20%3D%20%22Story%22) |
+|Tablero de arquitectura                        |[Tablero de arquitectura](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/6)                             |[Backlog arquitectura](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/6/backlog)|
