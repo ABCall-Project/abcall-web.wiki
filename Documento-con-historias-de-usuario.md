@@ -7,7 +7,12 @@ A continuación, se muestran backlog de funcionalidades en el siguiente enlace [
 
 ## Capacidad del grupo en términos de puntos de historia
 
-Como resultado de la estimación el equipo tiene una velocidad de <b><span style="font-size: 64pt">41</span> Puntos de historia (PH)</b> por sprints de 2 semanas se puede ver el calculo en el siguiente archivo [Calculo-velocidad.xlsx](https://github.com/user-attachments/files/16741818/Calculo-velocidad.xlsx) lo cual quiere decir que los puntos de historias por semana a ejecutarse por el equipo es de **20,5** PH para un total de **143,5** PH para el total del proyecto
+Como resultado de la estimación el equipo tiene una velocidad de <b><span style="font-size: 64pt">41</span> Puntos de historia (PH)</b> por sprints de 2 semanas se puede ver el calculo en el siguiente archivo [Calculo-velocidad.xlsx](https://github.com/user-attachments/files/16741818/Calculo-velocidad.xlsx) lo cual quiere decir que los puntos de historias por semana a ejecutarse por el equipo es de **20,5** PH para un total de **143,5** PH para el total del proyecto en resumen:
+|Variable |Puntos (PH)   |
+|----------|--------------|
+|PH/Sprint |41 PH         |
+|PH/Semana |20,5 PH       |
+|Total PH  |143,5 PH      |
 
 
 <img width="895" alt="resultado-velocidad-del-equipo" src="https://github.com/user-attachments/assets/70095985-7b3a-4155-b88c-a71c6e644363">
