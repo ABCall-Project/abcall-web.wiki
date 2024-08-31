@@ -20,7 +20,7 @@
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-3)
 # 4. Semana 4
-* ## [Hoja de trabajo con avance de los modelos de arquitectura]()
+* ## [Hoja de trabajo con avance de los modelos de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Hoja-de-trabajo-con-avance-de-los-modelos-de-arquitectura-patrones-detallados-y-experimento)
 * ## [Refinamiento estrategia de pruebas]()
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Showcase]()
