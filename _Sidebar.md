@@ -19,3 +19,8 @@
 * ## [Definición de frameworks y ambientes](https://github.com/ABCall-Project/abcall-web/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-3)
+# 4. Semana 4
+* ## [Hoja de trabajo con avance de los modelos de arquitectura]()
+* ## [Refinamiento estrategia de pruebas]()
+* ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
+* ## [Showcase]()
