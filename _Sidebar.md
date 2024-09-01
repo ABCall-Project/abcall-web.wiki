@@ -25,4 +25,3 @@
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Experimento](https://github.com/ABCall-Project/abcall-web/wiki/Experimentaci%C3%B3n)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-4)
-* ## [Experimento](https://github.com/ABCall-Project/abcall-web/wiki/Experimentaci%C3%B3n)
