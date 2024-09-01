@@ -3,8 +3,9 @@
 
 ## Miembros - Equipo de trabajo Code Squad
 
-<center><img src="https://github.com/user-attachments/assets/fcd21b21-1c75-4420-a61d-0af09d8b8758" alt="drawing" width="256"/></center>
-![Team](https://github.com/user-attachments/assets/14f5088f-2705-41ff-bafa-9450b4ece899)
+<img src="https://github.com/user-attachments/assets/fcd21b21-1c75-4420-a61d-0af09d8b8758" alt="drawing" width="256"/>
+
+![Team](https://github.com/user-attachments/assets/9b589cc5-92d9-41c4-8740-fe4b9b14d1b1)
 
 | Nombre                  | Correo                      |  Usuario github | Slack          | Rol Scrum        |
 | ------------------------| ----------------------------|-----------------|-----------|------------------|
