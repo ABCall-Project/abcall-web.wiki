@@ -27,7 +27,7 @@
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-4)
 # 5. Semana 5
 * ## [Documento de arquitectura refinado y detallado](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-arquitectura-refinado-y-detallado)
-* ## [Diseño final de experimentos]()
+* ## [Diseño final de experimentos](https://github.com/ABCall-Project/abcall-web/wiki/Dise%C3%B1o-final-de-los-experimentos)
 * ## [Refinamiento estrategia de pruebas]()
 * ## [Plan de trabajo y tablero]()
 * ## [Showcase]()
