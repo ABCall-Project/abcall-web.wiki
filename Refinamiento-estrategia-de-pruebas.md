@@ -1,0 +1,1 @@
+# Refinamiento estrategia de pruebas
