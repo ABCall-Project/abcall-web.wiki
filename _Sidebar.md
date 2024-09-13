@@ -34,6 +34,6 @@
 # 6. Semana 6
 * ## [Avance de la ejecución de los experimentos de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Avance-de-la-ejecuci%C3%B3n-de-los-experimentos-de-arquitectura-sobre-validaci%C3%B3n-de-ASR)
 * ## [Avances del prototipo versión web/móvil](https://github.com/ABCall-Project/abcall-web/wiki/Avances-del-prototipo-versi%C3%B3n-web-m%C3%B3vil)
-* ## [Documento de arquitectura]()
+* ## [Documento de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-arquitectura-refinado-y-detallado)
 * ## [Plan de trabajo y tablero]()
 * ## [Video con evidencias]()
