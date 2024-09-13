@@ -32,7 +32,7 @@
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-5)
 # 6. Semana 6
-* ## [Avance de la ejecución de los experimentos de arquitectura]()
+* ## [Avance de la ejecución de los experimentos de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Avance-de-la-ejecuci%C3%B3n-de-los-experimentos-de-arquitectura-sobre-validaci%C3%B3n-de-ASR)
 * ## [Avances del prototipo versión web/móvil](https://github.com/ABCall-Project/abcall-web/wiki/Avances-del-prototipo-versi%C3%B3n-web-m%C3%B3vil)
 * ## [Documento de arquitectura]()
 * ## [Plan de trabajo y tablero]()
