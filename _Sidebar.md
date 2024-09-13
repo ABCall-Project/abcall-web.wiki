@@ -31,3 +31,9 @@
 * ## [Refinamiento estrategia de pruebas](https://github.com/ABCall-Project/abcall-web/wiki/Refinamiento-estrategia-de-pruebas)
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-5)
+# 6. Semana 6
+* ## [Documento de arquitectura refinado y detallado]()
+* ## [Diseño final de experimentos]()
+* ## [Refinamiento estrategia de pruebas]()
+* ## [Plan de trabajo y tablero]()
+* ## [Showcase]()
