@@ -37,3 +37,10 @@
 * ## [Documento de arquitectura](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-arquitectura-refinado-y-detallado)
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Plan-de-trabajo-y-tablero)
 * ## [Video con evidencias](https://github.com/ABCall-Project/abcall-web/wiki/Video-con-evidencias)
+# 7. Semana 7
+* ## [Versión final del prototipo]()
+* ## [Resultados finales de experimentación]()
+* ## [Documento de arquitectura ajustado]()
+* ## [Versión inicial del plan de trabajo Proyecto Final]()
+* ## [Plan de trabajo y tablero]()
+* ## [Showcase]()
