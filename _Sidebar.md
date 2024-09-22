@@ -41,6 +41,8 @@
 * ## [Versión final del prototipo](https://github.com/ABCall-Project/abcall-web/wiki/Versión-final-del-prototipo)
 * ## [Resultados finales de experimentación](https://github.com/ABCall-Project/abcall-web/wiki/Resultados-finales-de-experimentación)
 * ## [Documento de arquitectura ajustado](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-arquitectura-ajustado)
-* ## [Versión inicial del plan de trabajo Proyecto Final]()
-* ## [Plan de trabajo y tablero]()
+* ## [Versión inicial del plan de trabajo Proyecto Final](https://github.com/ABCall-Project/abcall-web/wiki/Versión-inicial-del-plan-de-trabajo-Proyecto-Final)
+* ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Versión-final-del-prototipo)
 * ## [Showcase]()
+
+
