@@ -49,7 +49,7 @@
 * ## [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](https://github.com/ABCall-Project/abcall-web/wiki/Historias-de-usuario-detalladas-del-Sprint-1-del-Proyecto-Final-II)
 * ## [Presentación del prototipo web/móvil final](https://github.com/ABCall-Project/abcall-web/wiki/Versi%C3%B3n-final-del-prototipo)
 * ## [Documento de lecciones aprendidas Proyecto I](https://github.com/ABCall-Project/abcall-web/wiki/Documento-de-lecciones-aprendidas-Proyecto-I)
-* ## [Documento técnico]()
+* ## [Documento técnico](https://github.com/ABCall-Project/abcall-web/wiki/Documento-t%C3%A9cnico)
 * ## [Documento manual usuario]()
 * ## [Video con evidencias](https://github.com/ABCall-Project/abcall-web/wiki/Showcase-Semana-8)
 
