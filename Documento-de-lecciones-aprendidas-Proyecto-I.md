@@ -1,4 +1,7 @@
 # Documento de lecciones aprendidas Proyecto I
+## Video
+
+<iframe width="640" height="360" src="https://uniandes.voicethread.com/app/player/?threadId=29147036" frameborder="0" allowusermedia allowfullscreen allow="camera https://uniandes.voicethread.com; microphone https://uniandes.voicethread.com; fullscreen https://uniandes.voicethread.com;"></iframe>
 
 ## Retrospectiva lecciones aprendidas
 
