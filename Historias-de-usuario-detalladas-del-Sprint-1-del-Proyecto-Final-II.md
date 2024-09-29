@@ -1,1 +1,1 @@
-# [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](https://github.com/ABCall-Project/abcall-web/wiki/Documento-final-de-arquitectura-Proyecto-I)
+# Historias de usuario detalladas del Sprint 1 del Proyecto Final II
