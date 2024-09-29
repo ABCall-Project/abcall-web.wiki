@@ -45,7 +45,7 @@
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Versión-final-del-prototipo)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/%23-Showcase-Semana-7)
 # 8. Semana 8
-* ## [Documento final de arquitectura Proyecto I]()
+* ## [Documento final de arquitectura Proyecto I](https://github.com/ABCall-Project/abcall-web/wiki/Documento-final-de-arquitectura-Proyecto-I)
 * ## [Historias de usuario detalladas del Sprint 1 del Proyecto Final II]()
 * ## [Presentación del prototipo web/móvil final]()
 * ## [Documento de lecciones aprendidas Proyecto I]()
