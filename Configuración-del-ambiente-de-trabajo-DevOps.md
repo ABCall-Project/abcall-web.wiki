@@ -48,3 +48,6 @@ Se usa estrategia feature branches o git flow y es el siguiente
 2. Luego de develop a main/master debe hacerse otro PR de develop a main con maximo 1 aprobador
 
 3. Finalmente este ultimo PR deberá hacer el despliegue a producción.
+
+## Ejecución de pruebas
+
