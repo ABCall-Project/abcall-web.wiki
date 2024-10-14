@@ -2,7 +2,7 @@
 # [Acuerdos de equipo](https://github.com/ABCall-Project/abcall-web/wiki/Acuerdos-de-equipo)
 # Proyecto parte 2
 # 1. Semana 1
-* ## [Configuración del ambiente de trabajo DevOps]()
+* ## [Configuración del ambiente de trabajo DevOps](https://github.com/ABCall-Project/abcall-web/wiki/Configuraci%C3%B3n-del-ambiente-de-trabajo-DevOps)
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
