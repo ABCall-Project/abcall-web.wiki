@@ -26,14 +26,14 @@
 
 | Artefacto               | Commits                     | Pullrequests                |
 | ------------------------| ----------------------------| ----------------------------|
-|[abcall-issues-api](https://github.com/ABCall-Project/abcall-issues-api)| | |
-|[abcall-customer-api](https://github.com/ABCall-Project/abcall-customer-api)|| |
-|[abcall-websocket-service](https://github.com/ABCall-Project/abcall-websocket-service)|| |
-|[abcall-payment-api](https://github.com/ABCall-Project/abcall-payment-api)|| |
-|[abcall-app](https://github.com/ABCall-Project/abcall-app)|| |
-|[abcall-auth-api](https://github.com/ABCall-Project/abcall-auth-api)|| |
-|[abcall-web](https://github.com/ABCall-Project/abcall-web)|| |
-|[abcall-bff](https://github.com/ABCall-Project/abcall-bff)|| |
-|[abcall-api](https://github.com/ABCall-Project/abcall-api)|| |
-|[abcall-notifications-api](https://github.com/ABCall-Project/abcall-notifications-api)|| |
-|[abcall-reports-api](https://github.com/ABCall-Project/abcall-reports-api)|| |
+|[abcall-issues-api](https://github.com/ABCall-Project/abcall-issues-api)|[commits](https://github.com/ABCall-Project/abcall-issues-api/commits/develop/) | [pullrequests](https://github.com/ABCall-Project/abcall-issues-api/pulls) |
+|[abcall-customer-api](https://github.com/ABCall-Project/abcall-customer-api)|[commits](https://github.com/ABCall-Project/abcall-customer-api/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-customer-api/pulls?q=is%3Apr+is%3Aclosed) |
+|[abcall-websocket-service](https://github.com/ABCall-Project/abcall-websocket-service)|[commits](https://github.com/ABCall-Project/abcall-websocket-service/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-websocket-service/pulls?q=is%3Apr+is%3Acloseds) |
+|[abcall-payment-api](https://github.com/ABCall-Project/abcall-payment-api)|[commits](https://github.com/ABCall-Project/abcall-payment-api/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-payment-api/pulls?q=is%3Apr+is%3Aclosed) |
+|[abcall-app](https://github.com/ABCall-Project/abcall-app)|[commits](https://github.com/ABCall-Project/abcall-app/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-app/pulls?q=is%3Apr+is%3Aclosed) |
+|[abcall-auth-api](https://github.com/ABCall-Project/abcall-auth-api)|[commits](https://github.com/ABCall-Project/abcall-auth-api/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-auth-api/pulls?q=is%3Apr+is%3Aclosed) |
+|[abcall-web](https://github.com/ABCall-Project/abcall-web)|[commits](https://github.com/ABCall-Project/abcall-web/commits/develop/)|[pullrequets](https://github.com/ABCall-Project/abcall-web/pulls) |
+|[abcall-bff](https://github.com/ABCall-Project/abcall-bff)|[commits](https://github.com/ABCall-Project/abcall-bff/commits/develop/)|[pullrequets](https://github.com/ABCall-Project/abcall-bff/pulls?q=is%3Apr+is%3Aclosed) |
+|[abcall-api](https://github.com/ABCall-Project/abcall-api)|[commits](https://github.com/ABCall-Project/abcall-api/commits/main/)| [pullrequets](https://github.com/ABCall-Project/abcall-api/pulls) |
+|[abcall-notifications-api](https://github.com/ABCall-Project/abcall-notifications-api)|[commits](https://github.com/ABCall-Project/abcall-notifications-api/commits/develop/)|[pullrequets](https://github.com/ABCall-Project/abcall-notifications-api/pulls) |
+|[abcall-reports-api](https://github.com/ABCall-Project/abcall-reports-api)|[commits](https://github.com/ABCall-Project/abcall-reports-api/commits/develop/)|[pullrequets](https://github.com/ABCall-Project/abcall-reports-api/pulls?q=is%3Apr+is%3Aclosed) |
