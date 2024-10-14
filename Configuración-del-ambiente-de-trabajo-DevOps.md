@@ -51,3 +51,28 @@ Se usa estrategia feature branches o git flow y es el siguiente
 
 ## Ejecución de pruebas
 
+Se ha iniciado la implementación de pruebas unitarias en los repositorios de cada artefacto construido como parte del flujo de CI.
+
+* abcall-issues-api
+
+<img width="1054" alt="image" src="https://github.com/user-attachments/assets/bd5a17db-0e7d-4b2e-b4c0-70a63bb84302">
+
+
+* abcall-websocket-service
+
+<img width="1062" alt="image" src="https://github.com/user-attachments/assets/e3330675-7b21-49a1-b59d-53dac496a222">
+
+* abcall-payment-api
+
+<img width="978" alt="image" src="https://github.com/user-attachments/assets/0c8486fa-32d9-432c-b685-67d7c88224c2">
+
+* abcall-bff
+
+<img width="965" alt="image" src="https://github.com/user-attachments/assets/1dcc3797-6835-49cc-ab64-59321eff927f">
+
+* abcall-reports-api
+
+<img width="1035" alt="image" src="https://github.com/user-attachments/assets/783f2ec0-cfad-4ea4-8236-798a7f8b6931">
+
+
+
