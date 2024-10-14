@@ -37,3 +37,14 @@
 |[abcall-api](https://github.com/ABCall-Project/abcall-api)|[commits](https://github.com/ABCall-Project/abcall-api/commits/main/)| [pullrequests](https://github.com/ABCall-Project/abcall-api/pulls) |
 |[abcall-notifications-api](https://github.com/ABCall-Project/abcall-notifications-api)|[commits](https://github.com/ABCall-Project/abcall-notifications-api/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-notifications-api/pulls) |
 |[abcall-reports-api](https://github.com/ABCall-Project/abcall-reports-api)|[commits](https://github.com/ABCall-Project/abcall-reports-api/commits/develop/)|[pullrequests](https://github.com/ABCall-Project/abcall-reports-api/pulls?q=is%3Apr+is%3Aclosed) |
+
+## Flujo de trabajo y estrategia de versionamiento
+
+
+Se usa estrategia feature branches o git flow y es el siguiente
+
+1. Se debe crear un PR desde la rama feature a develop y deben existir 2 aprobadores como máximo.
+
+2. Luego de develop a main/master debe hacerse otro PR de develop a main con maximo 1 aprobador
+
+3. Finalmente este ultimo PR deberá hacer el despliegue a producción.
