@@ -19,4 +19,5 @@
 ## Sprint Backlog y asignación por integrante
 
 [Sprint Board](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
+
 [Sprint Backlog](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible)
