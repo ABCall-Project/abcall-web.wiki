@@ -15,3 +15,8 @@
 |[abcall-api](https://github.com/ABCall-Project/abcall-api)||
 |[abcall-notifications-api](https://github.com/ABCall-Project/abcall-notifications-api)||
 |[abcall-reports-api](https://github.com/ABCall-Project/abcall-reports-api)|[pipeline](https://github.com/ABCall-Project/abcall-reports-api/actions)|
+
+## Sprint Backlog y asignación por integrante
+
+[Sprint Board](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
+[Sprint Backlog](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible)
