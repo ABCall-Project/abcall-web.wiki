@@ -8,7 +8,9 @@
 
 ## Velocity chart
 
+![velocity-chart](https://github.com/user-attachments/assets/4b043a49-4de6-4e84-acaa-2a101f26467a)
 
+[velocity-chart.xlsx](https://github.com/user-attachments/files/17358991/velocity-chart.xlsx)
 
 ## Value chart
 
