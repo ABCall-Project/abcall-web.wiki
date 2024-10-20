@@ -5,7 +5,7 @@
 | Artefacto               | Integración Continua / Despliegue Continuo|
 | ------------------------| ----------------------------|
 |[abcall-issues-api](https://github.com/ABCall-Project/abcall-issues-api)|[pipeline](https://github.com/ABCall-Project/abcall-issues-api/actions) |
-|[abcall-customer-api](https://github.com/ABCall-Project/abcall-customer-api)||
+|[abcall-customer-api](https://github.com/ABCall-Project/abcall-customer-api)|[pipeline](https://github.com/ABCall-Project/abcall-customer-api/actions)|
 |[abcall-websocket-service](https://github.com/ABCall-Project/abcall-websocket-service)|[pipeline](https://github.com/ABCall-Project/abcall-websocket-service/actions)|
 |[abcall-payment-api](https://github.com/ABCall-Project/abcall-payment-api)|[pipeline](https://github.com/ABCall-Project/abcall-payment-api/actions)|
 |[abcall-app](https://github.com/ABCall-Project/abcall-app)|[pipeline](https://github.com/ABCall-Project/abcall-app/actions)|
