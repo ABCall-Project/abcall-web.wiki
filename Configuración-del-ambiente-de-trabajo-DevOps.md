@@ -8,7 +8,7 @@
 |[abcall-customer-api](https://github.com/ABCall-Project/abcall-customer-api)||
 |[abcall-websocket-service](https://github.com/ABCall-Project/abcall-websocket-service)|[pipeline](https://github.com/ABCall-Project/abcall-websocket-service/actions)|
 |[abcall-payment-api](https://github.com/ABCall-Project/abcall-payment-api)|[pipeline](https://github.com/ABCall-Project/abcall-payment-api/actions)|
-|[abcall-app](https://github.com/ABCall-Project/abcall-app)||
+|[abcall-app](https://github.com/ABCall-Project/abcall-app)|[pipeline](https://github.com/ABCall-Project/abcall-app/actions)|
 |[abcall-auth-api](https://github.com/ABCall-Project/abcall-auth-api)||
 |[abcall-web](https://github.com/ABCall-Project/abcall-web)||
 |[abcall-bff](https://github.com/ABCall-Project/abcall-bff)|[pipeline](https://github.com/ABCall-Project/abcall-bff/actions)|
