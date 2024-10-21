@@ -1,4 +1,4 @@
-# Evidencias de avance semanal
+# Evidencias de cierre de sprint
 
 ## Burndown chart
 
@@ -50,5 +50,9 @@
 ### abcall-auth-api
 
 ![image](https://github.com/user-attachments/assets/1f8e47c3-cb93-419b-95e2-78142d2fc6dd)
+
+### abcall-websocket
+
+![image](https://github.com/user-attachments/assets/3b5aa0af-63d1-441d-8386-2229ac75c858)
 
 
