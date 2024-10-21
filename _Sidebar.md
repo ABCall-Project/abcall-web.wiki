@@ -6,6 +6,12 @@
 * ## [Evidencias de avance semanal](https://github.com/ABCall-Project/abcall-web/wiki/Evidencias-de-avance-semanal)
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/29237313)
+# 2. Semana 2
+* ## [Evidencias de avance DevOps](https://github.com/ABCall-Project/abcall-web/wiki/Configuraci%C3%B3n-del-ambiente-de-trabajo-DevOps)
+* ## [Evidencias de cierre sprint](https://github.com/ABCall-Project/abcall-web/wiki/Evidencias-de-avance-semanal)
+* ## [Historias de usuario detalladas del Sprint 2](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
+* ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
+* ## [Video con evidencias]()
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
