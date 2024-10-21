@@ -10,7 +10,7 @@
 |[abcall-payment-api](https://github.com/ABCall-Project/abcall-payment-api)|[pipeline](https://github.com/ABCall-Project/abcall-payment-api/actions)|
 |[abcall-app](https://github.com/ABCall-Project/abcall-app)|[pipeline](https://github.com/ABCall-Project/abcall-app/actions)|
 |[abcall-auth-api](https://github.com/ABCall-Project/abcall-auth-api)|[pipeline](https://github.com/ABCall-Project/abcall-auth-api/actions)|
-|[abcall-web](https://github.com/ABCall-Project/abcall-web)||
+|[abcall-web](https://github.com/ABCall-Project/abcall-web)|[pipeline](https://github.com/ABCall-Project/abcall-web/actions)|
 |[abcall-bff](https://github.com/ABCall-Project/abcall-bff)|[pipeline](https://github.com/ABCall-Project/abcall-bff/actions)|
 |[abcall-api](https://github.com/ABCall-Project/abcall-api)||
 |[abcall-notifications-api](https://github.com/ABCall-Project/abcall-notifications-api)||
