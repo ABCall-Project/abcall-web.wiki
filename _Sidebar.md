@@ -9,7 +9,7 @@
 # 2. Semana 2
 * ## [Evidencias de avance DevOps](https://github.com/ABCall-Project/abcall-web/wiki/Configuraci%C3%B3n-del-ambiente-de-trabajo-DevOps)
 * ## [Evidencias de cierre sprint](https://github.com/ABCall-Project/abcall-web/wiki/Evidencias-de-avance-semanal)
-* ## [Historias de usuario detalladas del Sprint 2](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
+* ## [Historias de usuario detalladas del Sprint 2](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible)
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Video con evidencias]()
 # Proyecto parte 1
