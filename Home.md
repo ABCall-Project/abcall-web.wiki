@@ -21,3 +21,7 @@
 |Tablero de funcionalidades                         |[Tablero de funcionalidades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)                             |[Backlog funcional](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible) |
 |Tablero de actividades                        |[Tablero de actividades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/5?label=Actividades)|[Backlog actividades](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/5?label=Actividades) |
 |Tablero de arquitectura                        |[Tablero de arquitectura](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/6)                             |[Backlog arquitectura](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/6/backlog)|
+
+## Sprint 1
+
+Apk [V1.0.0](https://drive.google.com/file/d/1sRD-69_Rq2dYLtjpuurOFScaMScMHfQU/view?usp=sharing)
