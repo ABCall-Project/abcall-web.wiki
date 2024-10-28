@@ -8,9 +8,18 @@
 
 ## Velocity chart
 
+![velocity-chart-sprint2](https://github.com/user-attachments/assets/d7034bc3-32c9-429e-ad68-862a4656ea63)
+
+
+[velocity-chart](https://github.com/user-attachments/files/17536180/velocity-chart.2.xlsx)
 
 
 ## Value chart
+
+![business-value-sprint2](https://github.com/user-attachments/assets/7969de44-a7e9-4192-b5d1-f733f381ac7c)
+
+[business-value](https://github.com/user-attachments/files/17536183/business-value.1.xlsx)
+
 
 
 ## Test coverage
