@@ -2,7 +2,7 @@
 
 ## Burndown chart
 
-
+![burdownchart-sprint2-semana3](https://github.com/user-attachments/assets/b33a77c3-2426-4699-a817-72bf6b57d728)
 
 
 
