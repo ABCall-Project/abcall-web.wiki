@@ -32,7 +32,7 @@
 
 ### abcall-issues-api
 
-![image](https://github.com/user-attachments/assets/497389c6-807b-4963-b3a6-f88ed34e941f)
+![Screenshot 2024-10-27 at 9 34 44 PM](https://github.com/user-attachments/assets/897d1c80-d624-4edd-a390-6e5575cf6659)
 
 ### abcall-customer-api
 
