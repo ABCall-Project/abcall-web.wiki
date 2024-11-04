@@ -50,7 +50,8 @@
 
 ### abcall-customer-api
 
-![image](https://github.com/user-attachments/assets/90430d9b-c238-4f4f-b83f-d9d85574fb85)
+![Screenshot 2024-11-03 at 11 37 16 PM](https://github.com/user-attachments/assets/7f405f26-44f4-47ba-b65e-127b4ea3f101)
+
 
 ### abcall-auth-api
 
