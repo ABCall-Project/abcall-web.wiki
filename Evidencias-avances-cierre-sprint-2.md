@@ -1,1 +1,61 @@
 # Evidencias avances cierre sprint 2
+## Burndown chart
+
+
+<img width="1240" alt="burndown-chart-final-sprint2" src="https://github.com/user-attachments/assets/a9dfebd0-7c31-4471-b288-d0015020c022">
+
+
+
+## Velocity chart
+
+![velocity-chart-sprint-2](https://github.com/user-attachments/assets/ea86f535-26b4-42fb-9935-4f9fb7a3fc6d)
+
+[velocity-chart.xlsx](https://github.com/user-attachments/files/17613211/velocity-chart.xlsx)
+
+
+## Value chart
+
+![business-value-chart-sprint-2](https://github.com/user-attachments/assets/90177b5b-b1e1-4cf1-8c29-8571e1cfa7c1)
+
+
+[velocity-chart.xlsx](https://github.com/user-attachments/files/17613215/velocity-chart.xlsx)
+
+
+## Release Burndownchart
+
+![release-burndownchart-sprint-2](https://github.com/user-attachments/assets/8000fb2b-a0ef-4685-8482-9bbcaac731c1)
+
+[Release-burndown-chart.xlsx](https://github.com/user-attachments/files/17613225/Release-burndown-chart.xlsx)
+
+## Test coverage
+
+### abcall-web
+<img width="1507" alt="image" src="https://github.com/user-attachments/assets/f1d52458-10b3-4a57-bc12-18a9180f1258">
+
+### abcall-payment-api
+
+![image](https://github.com/user-attachments/assets/3c21ed5c-e09d-4c86-bb56-d8019a7fc1f9)
+
+### abcall-bff
+
+![image](https://github.com/user-attachments/assets/2e240d41-175f-4197-932b-d9f0b8af6059)
+
+### abcall-reports-api
+
+![image](https://github.com/user-attachments/assets/ca1a8b5a-d84e-4bd2-8749-08938c0ade9c)
+
+### abcall-issues-api
+
+![Screenshot 2024-10-27 at 9 34 44 PM](https://github.com/user-attachments/assets/897d1c80-d624-4edd-a390-6e5575cf6659)
+
+### abcall-customer-api
+
+![image](https://github.com/user-attachments/assets/90430d9b-c238-4f4f-b83f-d9d85574fb85)
+
+### abcall-auth-api
+
+![image](https://github.com/user-attachments/assets/1f8e47c3-cb93-419b-95e2-78142d2fc6dd)
+
+### abcall-websocket
+
+![image](https://github.com/user-attachments/assets/3b5aa0af-63d1-441d-8386-2229ac75c858)
