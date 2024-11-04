@@ -18,7 +18,7 @@
 # 4. Semana 4
 * ## [Evidencias de avance DevOps](https://github.com/ABCall-Project/abcall-web/wiki/Configuraci%C3%B3n-del-ambiente-de-trabajo-DevOps)
 * ## [Evidencias de cierre sprint](https://github.com/ABCall-Project/abcall-web/wiki/Evidencias-avances-cierre-sprint-2)
-* ## [Historias de usuario detalladas del Sprint 3]()
+* ## [Historias de usuario detalladas del Sprint 3](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4/backlog?epics=visible)
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
