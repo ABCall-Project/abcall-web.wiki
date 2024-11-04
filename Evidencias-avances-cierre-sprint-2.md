@@ -55,7 +55,8 @@
 
 ### abcall-auth-api
 
-![image](https://github.com/user-attachments/assets/1f8e47c3-cb93-419b-95e2-78142d2fc6dd)
+![Screenshot 2024-11-03 at 11 42 02 PM](https://github.com/user-attachments/assets/c2b5bebf-d5f8-4a65-b087-6c6c3cd464cc)
+
 
 ### abcall-websocket
 
