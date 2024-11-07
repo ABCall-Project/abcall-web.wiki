@@ -28,4 +28,4 @@ Apk [V1.0.0](https://drive.google.com/file/d/1sRD-69_Rq2dYLtjpuurOFScaMScMHfQU/v
 
 ## Sprint 2
 
-Apk [V2.0.0](https://drive.google.com/file/d/10roCQXwCHmqijgBuZ5dlEwSXfV6l_qlW/view?usp=sharing)
+Apk [V2.0.0](https://drive.google.com/file/d/1WSW_mFE0i53dBvGsTRDhmCStpzZ0D2Sm/view?usp=sharing)
