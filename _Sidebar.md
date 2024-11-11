@@ -24,7 +24,7 @@
 * ## [Evidencias de avance semanal](https://github.com/ABCall-Project/abcall-web/wiki/Evidencia-avance-sprint-3-semana-1)
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Propuesta Alcance Sprint 3](https://github.com/ABCall-Project/abcall-web/wiki/Alcance-Sprint-3)
-* ## [Video con evidencias]()
+* ## [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/29373876/165324444)
 
 # Proyecto parte 1
 # 1. Semana 1
