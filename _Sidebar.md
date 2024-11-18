@@ -30,7 +30,7 @@
 * ## [Configuración del ambiente de trabajo DevOps](https://github.com/ABCall-Project/abcall-web/wiki/Configuraci%C3%B3n-del-ambiente-de-trabajo-DevOps)
 * ## [Evidencias de avance semanal](https://github.com/ABCall-Project/abcall-web/wiki/Evidencia-avance-sprint-3-semana-2)
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
-* ## [Video con evidencias]()
+* ## [Video con evidencias](https://uniandes.voicethread.com/myvoice/thread/29407406)
 
 # Proyecto parte 1
 # 1. Semana 1
