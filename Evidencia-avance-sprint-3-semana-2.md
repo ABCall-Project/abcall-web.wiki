@@ -3,18 +3,24 @@
 ## Burndown chart
 
 
+![burndown-chart-sprint3-semana2-2](https://github.com/user-attachments/assets/c6625545-8078-4fa2-a350-2de6c64d80c2)
+
 
 
 
 ## Velocity chart
 
+![velocity-chart-sprint3-semana2](https://github.com/user-attachments/assets/52575fb6-7146-467c-9ddc-8a69fe93a20f)
 
+[velocity-chart (5).xlsx](https://github.com/user-attachments/files/17794058/velocity-chart.5.xlsx)
 
 
 ## Value chart
 
 
+![business-value-sprint3-semana2](https://github.com/user-attachments/assets/56ab89ff-2c0d-449f-ba29-08d513614a7f)
 
+[business-value (3).xlsx](https://github.com/user-attachments/files/17794111/business-value.3.xlsx)
 
 
 ## Test coverage
