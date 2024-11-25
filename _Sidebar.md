@@ -37,7 +37,7 @@
 * ## [Evidencias de cierre sprint 3](https://github.com/ABCall-Project/abcall-web/wiki/Evidencia-cierre-de-sprint-3)
 * ## [Documentación del producto final]()
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
-* ## [Video con evidencias incluido funcionalidad]()
+* ## [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/29442172)
 
 # Proyecto parte 1
 # 1. Semana 1
