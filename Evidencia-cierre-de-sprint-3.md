@@ -3,6 +3,8 @@
 ## Burndown chart
 
 ![burndownchart-sprint3-semana3](https://github.com/user-attachments/assets/8e81d233-962a-4e39-b7e5-4cdef99d636f)
+[Releas burndown chart.xlsx](https://github.com/user-attachments/files/17896211/Releas.burndown.chart.xlsx)
+
 
 
 ## Release Burndown chart
@@ -27,33 +29,42 @@
 
 ### abcall-web
 
+![image](https://github.com/user-attachments/assets/7cfff37c-f50a-4305-b49a-d41a7b2e10fb)
+
 
 ### abcall-payment-api
 
+![image](https://github.com/user-attachments/assets/a35e483c-2958-4ef4-888c-349062313ed3)
 
 
 ### abcall-bff
 
+![image](https://github.com/user-attachments/assets/6e4c5f80-5b03-458b-a308-d7d4e4bb9d05)
 
 
 ### abcall-reports-api
 
+![image](https://github.com/user-attachments/assets/0cf4d656-781a-4216-84c0-e9e89042d3d6)
 
 
 ### abcall-issues-api
+![image](https://github.com/user-attachments/assets/c3f58b18-047c-4dc7-85a3-3263de13c2e2)
 
 
 
 ### abcall-customer-api
+![image](https://github.com/user-attachments/assets/b4d6e204-c84e-4993-be47-59aad5b322bd)
 
 
 
 ### abcall-auth-api
 
+![image](https://github.com/user-attachments/assets/696ee009-7ef3-4ac0-9bbf-977180cdb1e6)
 
 
 ### abcall-websocket
 
+![image](https://github.com/user-attachments/assets/6c27c32d-8c6a-4b8e-8cc5-5b95abc55c83)
 
 
 ### Retrospectiva Sprint 3.
