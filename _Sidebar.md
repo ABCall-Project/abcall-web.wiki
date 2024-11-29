@@ -38,7 +38,7 @@
 * ## [Documentación del producto final]()
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/29442172)
-
+* ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
@@ -84,7 +84,6 @@
 * ## [Versión inicial del plan de trabajo Proyecto Final](https://github.com/ABCall-Project/abcall-web/wiki/Versión-inicial-del-plan-de-trabajo-Proyecto-Final)
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Versión-final-del-prototipo)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/%23-Showcase-Semana-7)
-* ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
 # 8. Semana 8
 * ## [Documento final de arquitectura Proyecto I](https://github.com/ABCall-Project/abcall-web/wiki/Documento-final-de-arquitectura-Proyecto-I)
 * ## [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](https://github.com/ABCall-Project/abcall-web/wiki/Historias-de-usuario-detalladas-del-Sprint-1-del-Proyecto-Final-II)
