@@ -84,6 +84,7 @@
 * ## [Versión inicial del plan de trabajo Proyecto Final](https://github.com/ABCall-Project/abcall-web/wiki/Versión-inicial-del-plan-de-trabajo-Proyecto-Final)
 * ## [Plan de trabajo y tablero](https://github.com/ABCall-Project/abcall-web/wiki/Versión-final-del-prototipo)
 * ## [Showcase](https://github.com/ABCall-Project/abcall-web/wiki/%23-Showcase-Semana-7)
+* ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
 # 8. Semana 8
 * ## [Documento final de arquitectura Proyecto I](https://github.com/ABCall-Project/abcall-web/wiki/Documento-final-de-arquitectura-Proyecto-I)
 * ## [Historias de usuario detalladas del Sprint 1 del Proyecto Final II](https://github.com/ABCall-Project/abcall-web/wiki/Historias-de-usuario-detalladas-del-Sprint-1-del-Proyecto-Final-II)
