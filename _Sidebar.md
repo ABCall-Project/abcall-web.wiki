@@ -40,6 +40,7 @@
 * ## [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/29442172)
 * ## [Pruebas Manuales](https://github.com/ABCall-Project/abcall-web/wiki/Pruebas-Manuales-%E2%80%90-Abcall)
 * ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
+* ## [Cumplimiento de ASR's](https://github.com/ABCall-Project/abcall-web/wiki/Evidencia-de-cumplimiento-de-ASR's)
 
 # 8. Semana 8
 * ## [Entrega Final](https://github.com/ABCall-Project/abcall-web/wiki/Entrega-Final-%E2%80%90-Semana-8)
