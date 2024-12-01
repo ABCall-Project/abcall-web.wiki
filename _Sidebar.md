@@ -41,7 +41,7 @@
 * ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
 
 # 8. Semana 8
-* ## [Entrega Final]()
+* ## [Entrega Final](https://github.com/ABCall-Project/abcall-web/wiki/Entrega-Final-%E2%80%90-Semana-8)
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
