@@ -39,6 +39,9 @@
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/29442172)
 * ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
+
+# 8. Semana 8
+* ## [Entrega Final]()
 # Proyecto parte 1
 # 1. Semana 1
 * ## [Épicas y features asociados al proyecto](https://github.com/ABCall-Project/abcall-web/wiki/%C3%89picas-y-features-asociados-al-proyecto)
