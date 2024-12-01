@@ -38,6 +38,7 @@
 * ## [Documentación del producto final]()
 * ## [Tablero del Proyecto](https://miso-projects.atlassian.net/jira/software/c/projects/ABC/boards/4)
 * ## [Video con evidencias incluido funcionalidad](https://uniandes.voicethread.com/myvoice/thread/29442172)
+* ## [Pruebas Manuales](https://github.com/ABCall-Project/abcall-web/wiki/Pruebas-Manuales-%E2%80%90-Abcall)
 * ## [Manual de Usuario](https://github.com/ABCall-Project/abcall-web/wiki/Manual-De-Usuario)
 
 # 8. Semana 8
